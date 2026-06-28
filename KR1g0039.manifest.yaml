@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1g0039/v1
+canonical_location: https://kanripo.org/bkk/KR1g0039/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 五經疑問一卷
+  identifiers:
+    krp: KR1g0039
+  tags:
+    kr-categories: KR1g
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1g0039.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1g0039_001.yaml, hash: 'sha256:60e0220158377fe81fa968c41e825bc286ddd458fa4fdb182faea0a11be3f53e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1g0039_001.markers.yaml, hash: 'sha256:d9d2e6a82e26ae2df15d8a09af6b6ae3ae70a758581202903b621930e09fcf40'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1g0039_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1541
+  label: 五經疑問
+  type: section
+  level: 1
+hash: sha256:95f4c9452f5ed693a61316c69c87335b11d73b7b6dcd1e391744a96c169c970d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
